@@ -114,7 +114,7 @@ export const Footer = () => {
                 >
                   <MessageCircle size={18} className="text-[#25D366] mt-0.5 flex-shrink-0" />
                   <div>
-                    <div className="text-[11px] uppercase tracking-wider text-white/40">WhatsApp</div>
+                    <div className="text-[11px] uppercase tracking-wider text-white/60">WhatsApp</div>
                     <div className="group-hover:underline">{CONTACT.whatsappDisplay}</div>
                   </div>
                 </a>
@@ -127,7 +127,7 @@ export const Footer = () => {
                 >
                   <Mail size={18} className="text-[#FFD700] mt-0.5 flex-shrink-0" />
                   <div>
-                    <div className="text-[11px] uppercase tracking-wider text-white/40">E-mail</div>
+                    <div className="text-[11px] uppercase tracking-wider text-white/60">E-mail</div>
                     <div className="break-all group-hover:underline">{CONTACT.email}</div>
                   </div>
                 </a>
@@ -135,7 +135,7 @@ export const Footer = () => {
               <li className="flex items-start gap-3 text-white/65">
                 <Instagram size={18} className="text-[#FFD700] mt-0.5 flex-shrink-0" />
                 <div>
-                  <div className="text-[11px] uppercase tracking-wider text-white/40">Instagram</div>
+                  <div className="text-[11px] uppercase tracking-wider text-white/60">Instagram</div>
                   <a
                     href={`https://instagram.com/${CONTACT.instagram}`}
                     target="_blank"
@@ -151,10 +151,10 @@ export const Footer = () => {
         </div>
 
         <div className="mt-14 pt-6 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-3">
-          <p className="text-xs text-white/40" data-testid="footer-copyright">
+          <p className="text-xs text-white/60" data-testid="footer-copyright">
             © {year} Denizio&apos;s IA Global Solutions. Todos os direitos reservados.
           </p>
-          <p className="text-xs text-white/30">
+          <p className="text-xs text-white/60">
             Automação com inteligência que transforma.
           </p>
         </div>
