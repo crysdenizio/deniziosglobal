@@ -28,7 +28,7 @@ const Bubble = ({ from, text }) => {
         }`}
       >
         {text}
-        <div className="flex justify-end items-center gap-0.5 mt-1 text-[10px] text-neutral-500">
+        <div className="flex justify-end items-center gap-0.5 mt-1 text-[10px] text-neutral-600">
           <span>{new Date().getHours()}:{String(new Date().getMinutes()).padStart(2, "0")}</span>
           {!isIA && <CheckCheck size={12} className="text-[#34B7F1]" />}
         </div>
@@ -141,7 +141,7 @@ export const PhoneMockup = ({ autoplay = true, loop = true }) => {
 
             {/* Input bar */}
             <div className="bg-[#1f2c33] px-3 py-2 flex items-center gap-2">
-              <div className="flex-1 bg-[#2a3942] rounded-full px-3 py-1.5 text-[11px] text-white/40">
+              <div className="flex-1 bg-[#2a3942] rounded-full px-3 py-1.5 text-[11px] text-white/60">
                 Digite uma mensagem...
               </div>
               <div className="w-7 h-7 rounded-full bg-[#25D366] flex items-center justify-center">
