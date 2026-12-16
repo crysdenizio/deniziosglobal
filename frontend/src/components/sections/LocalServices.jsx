@@ -72,7 +72,7 @@ export const LocalServices = () => {
 
         <p className="mt-8 text-sm text-white/50">
           Quer saber quem somos?{" "}
-          <Link to="/sobre" className="text-[#FFD700] hover:underline">
+          <Link to="/sobre" className="text-[#FFD700] underline underline-offset-2 hover:text-white">
             Conheça a Denizio&apos;s IA
           </Link>
           .
