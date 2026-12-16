@@ -70,7 +70,7 @@ export const Footer = () => {
 
           {/* Quick links */}
           <div className="md:col-span-3">
-            <h4 className="font-['Outfit'] text-white font-medium mb-5 text-sm uppercase tracking-widest">Links rápidos</h4>
+            <h3 className="font-['Outfit'] text-white font-medium mb-5 text-sm uppercase tracking-widest">Links rápidos</h3>
             <ul className="space-y-3">
               {QUICK_LINKS.map((l) => (
                 <li key={l.href}>
@@ -85,7 +85,7 @@ export const Footer = () => {
               ))}
             </ul>
 
-            <h4 className="font-['Outfit'] text-white font-medium mt-8 mb-5 text-sm uppercase tracking-widest">Serviços</h4>
+            <h3 className="font-['Outfit'] text-white font-medium mt-8 mb-5 text-sm uppercase tracking-widest">Serviços</h3>
             <ul className="space-y-3" data-testid="footer-services">
               {seo.pages.map((p) => (
                 <li key={p.slug}>
@@ -102,7 +102,7 @@ export const Footer = () => {
 
           {/* Contact */}
           <div className="md:col-span-4">
-            <h4 className="font-['Outfit'] text-white font-medium mb-5 text-sm uppercase tracking-widest">Contato</h4>
+            <h3 className="font-['Outfit'] text-white font-medium mb-5 text-sm uppercase tracking-widest">Contato</h3>
             <ul className="space-y-4 text-sm">
               <li>
                 <a
